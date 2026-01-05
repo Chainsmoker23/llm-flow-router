@@ -1,0 +1,24 @@
+{
+  "name": "llm-flow-router",
+  "version": "1.0.2",
+  "description": "Tiny Express-like multiplexer for routing prompts to multiple AI providers with middleware",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "ai",
+    "llm",
+    "multiplexer",
+    "router",
+    "grok",
+    "openai",
+    "anthropic",
+    "middleware"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  }
+}
